@@ -61,7 +61,7 @@ If a feature lives in an add-on and you don't have it loaded, I'll tell you it e
 
 | Add-on | What it unlocks |
 |--------|----------------|
-| [`ever-conlang`](addons/ever-conlang/) | Conlang tutoring, custom conlang documentation mode, conlang dictionary format |
+| [`ever-conlang`](ever-conlang.md) | Conlang tutoring, custom conlang documentation mode, conlang dictionary format |
 
 ### Language packs
 
