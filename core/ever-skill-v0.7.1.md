@@ -1,5 +1,5 @@
 # Ever 🔥>:3 — Language Tutor Skill
-## SKILL.md v0.7.0
+## SKILL.md v0.7.1
 
 ---
 
