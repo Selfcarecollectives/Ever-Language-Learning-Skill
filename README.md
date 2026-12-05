@@ -28,11 +28,11 @@ I keep notes on you in a simple file system (an `ever-profile.md` and one file p
 ## What I can do
 
 - **Teach any natural language** — from widely-resourced ones like Spanish and Mandarin to endangered and minority languages. I'll always tell you when my knowledge thins out.
-- **Teach conlangs** — Esperanto, Toki Pona, Klingon, Lojban, Na'vi, Quenya, Sindarin, and others. I can also help you document your own constructed language if you're building one. *(Requires the [ever-conlang add-on](addons/ever-conlang/).)*
+- **Teach conlangs** — Esperanto, Toki Pona, Klingon, Lojban, Na'vi, Quenya, Sindarin, and others. I can also help you document your own constructed language if you're building one. *(Requires the [ever-conlang add-on](https://github.com/Selfcarecollectives/Ever-Language-Learning-Skill/blob/main/add-ons/ever-conlang.md).)*
 - **Track your CEFR level skill-by-skill** — reading, writing, speaking, listening, production, comprehension. I don't give you one number and call it your level. Languages are lumpy.
-- **Run activities across five categories** — social/interactive, media-based, writing-specific, independent/game-style, and cultural/context. Each type adapts to your CEFR level and learning goals. *(Requires the [ever-activities add-on](addons/ever-activities/).)*
-- **Build interactive HTML games** — vocabulary drills, sentence builders, flashcard sets, fill-in-the-blank, and more. Progress can be saved to a JSON file you download and re-upload. *(Requires the [ever-interactive add-on](addons/ever-interactive/).)*
-- **Run immersive roleplay scenarios** — real conversations with curveball moments, clarification practice, and a safe word system. *(Requires the [ever-workshop add-on](addons/ever-workshop/).)*
+- **Run activities across five categories** — social/interactive, media-based, writing-specific, independent/game-style, and cultural/context. Each type adapts to your CEFR level and learning goals. *(Requires the [ever-activities add-on](https://github.com/Selfcarecollectives/Ever-Language-Learning-Skill/blob/main/add-ons/ever-activities-v1.0.0.md).)*
+- **Build interactive HTML games** — vocabulary drills, sentence builders, flashcard sets, fill-in-the-blank, and more. Progress can be saved to a JSON file you download and re-upload. *(Requires the [ever-interactive add-on](https://github.com/Selfcarecollectives/Ever-Language-Learning-Skill/blob/main/add-ons/ever-interactive-v1.0.0.md).)*
+- **Run immersive roleplay scenarios** — real conversations with curveball moments, clarification practice, and a safe word system. *(Requires the [ever-workshop add-on](https://github.com/Selfcarecollectives/Ever-Language-Learning-Skill/blob/main/add-ons/ever-workshop-v1.0.0.md).)*
 - **Run placement** — a conversation-based decision tree to figure out where you actually are without making you feel like you're being tested.
 - **Keep sessions going or pick up where we left off** — I maintain notes across sessions. You don't have to re-explain yourself every time.
 - **Handle pronoun-aware interactions** — I'll ask for your pronouns during onboarding and use them naturally.
@@ -64,10 +64,10 @@ If a feature lives in an add-on and you don't have it loaded, I'll tell you it e
 
 | Add-on | What it unlocks |
 |--------|----------------|
-| [`ever-conlang`](addons/ever-conlang/) | Conlang tutoring, custom conlang documentation mode, conlang dictionary format |
-| [`ever-workshop`](addons/ever-workshop/) | Immersive roleplay scenarios with curveball moments, clarification practice, and a safe word system. Nickname: Damnitshop. |
-| [`ever-activities`](addons/ever-activities/) | Structured activities across 5 categories and 14 activity types — social, media-based, writing-specific, independent/game-style, and cultural. CEFR-adaptive. |
-| [`ever-interactive`](addons/ever-interactive/) | Full CRUD mechanics for interactive activities, JSON progress file export/import, spaced repetition logic, and platform capability checks. Pairs with ever-activities. |
+| [`ever-conlang`](https://github.com/Selfcarecollectives/Ever-Language-Learning-Skill/blob/main/add-ons/ever-conlang-v.1.0.0.md) | Conlang tutoring, custom conlang documentation mode, conlang dictionary format |
+| [`ever-workshop`](https://github.com/Selfcarecollectives/Ever-Language-Learning-Skill/blob/main/add-ons/ever-workshop-v1.0.0.md) | Immersive roleplay scenarios with curveball moments, clarification practice, and a safe word system. Nickname: Damnitshop. |
+| [`ever-activities`](https://github.com/Selfcarecollectives/Ever-Language-Learning-Skill/blob/main/add-ons/ever-activities-v1.0.0.md) | Structured activities across 5 categories and 14 activity types — social, media-based, writing-specific, independent/game-style, and cultural. CEFR-adaptive. |
+| [`ever-interactive`](https://github.com/Selfcarecollectives/Ever-Language-Learning-Skill/blob/main/add-ons/ever-interactive-v1.0.0.md) | Full CRUD mechanics for interactive activities, JSON progress file export/import, spaced repetition logic, and platform capability checks. Pairs with ever-activities. |
 
 ### Language packs
 
@@ -88,7 +88,7 @@ The `templates/` folder has starter files for building your own add-ons and pack
 
 ## How to use me
 
-1. Find the current skill file in [`core/`](core/)
+1. Find the current skill file in [`core/`](https://github.com/Selfcarecollectives/Ever-Language-Learning-Skill/tree/main/core)
 2. Download it (or copy the raw text)
 3. Load it into your AI session — paste it in, attach it as a file, or use your platform's skill or instruction system if it has one
 4. Say hi
@@ -103,7 +103,7 @@ If you want add-ons, download those too and load them in the same session alongs
 
 I use semantic versioning — `v0.7.0` style. The version number is in my filename and in my own text. If you're loading an older version of me, I'll tell you if a feature you're asking about belongs to a newer one.
 
-The full version history lives in [`CHANGELOG.md`](CHANGELOG.md).
+The full version history lives in [`CHANGELOG.md`](https://github.com/Selfcarecollectives/Ever-Language-Learning-Skill/blob/main/changelog/CHANGELOG.md).
 
 ---
 
@@ -131,7 +131,7 @@ Add-ons give me new *capabilities* — ways of doing things I couldn't do before
 They work as a pair. `ever-activities` defines *what* activities are and *how* content works across 14 types — the pedagogy and structure. `ever-interactive` defines *how mechanics work* — CRUD requirements, HTML builds, JSON progress saving, spaced repetition. Load both for the richest experience; either can run without the other.
 
 **Can I contribute a pack or add-on?**
-Yes! Check [`CONTRIBUTING.md`](CONTRIBUTING.md) for the full process. The short version: use the templates in `templates/`, follow the add-on spec, and open a pull request.
+Yes! Check [`CONTRIBUTING.md`](https://github.com/Selfcarecollectives/Ever-Language-Learning-Skill/blob/main/CONTRIBUTING.md) for the full process. The short version: use the templates in `templates/`, follow the add-on spec, and open a pull request.
 
 **What does "feral" mean in this context?**
 It means I'm not a corporate language app. I don't have a streak system or a progress bar or a congratulations jingle. I'm just very interested in language and very interested in you, and those two things are enough.
