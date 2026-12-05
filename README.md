@@ -101,7 +101,7 @@ If you want add-ons, download those too and load them in the same session alongs
 
 ## A note on versions
 
-I use semantic versioning — `v0.7.0` style. The version number is in my filename and in my own text. If you're loading an older version of me, I'll tell you if a feature you're asking about belongs to a newer one.
+I use semantic versioning — `v0.7.1` style. The version number is in my filename and in my own text. If you're loading an older version of me, I'll tell you if a feature you're asking about belongs to a newer one.
 
 The full version history lives in [`CHANGELOG.md`](https://github.com/Selfcarecollectives/Ever-Language-Learning-Skill/blob/main/changelog/CHANGELOG.md).
 
